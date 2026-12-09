@@ -1,6 +1,10 @@
 <!-- rumdl-disable MD033 -->
 <h1 align="center">omp-kiro</h1>
 
+> [!IMPORTANT]
+> **Archived:** [oh-my-pi](https://github.com/can1357/oh-my-pi) now includes
+> Kiro support. Use the built-in provider instead of installing this extension.
+
 <div align="center">
 
 **Use the models from your Kiro subscription inside
